@@ -1,6 +1,3 @@
-# agent-skills
-Production-grade React development,  component design, hooks, performance and maintainability
-
 # Agent Skills
 
 A curated collection of AI agent skills for software engineering, frontend development, backend engineering, architecture, and AI-assisted development.
